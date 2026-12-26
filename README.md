@@ -37,3 +37,7 @@ A Python-based data analysis project using Pandas and Matplotlib to analyze e-co
 ---
 
 <p align="center">✨ Thank you for visiting my profile! ✨</p>
+
+<p align="center">
+  <img src="banner.png" width="100%" />
+</p>
