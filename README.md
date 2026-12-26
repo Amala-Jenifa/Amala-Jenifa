@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Amala Jenifa</h1>
 <h3 align="center">B.Sc Computer Science with Data Science Student</h3>
@@ -37,7 +40,3 @@ A Python-based data analysis project using Pandas and Matplotlib to analyze e-co
 ---
 
 <p align="center">✨ Thank you for visiting my profile! ✨</p>
-
-<p align="center">
-  <img src="banner.png" width="100%" />
-</p>
