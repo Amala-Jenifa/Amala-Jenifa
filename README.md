@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Amala Jenifa GitHub Banner"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Amala Jenifa</h1>
 <h3 align="center">B.Sc Computer Science with Data Science Student</h3>
 
